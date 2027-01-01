@@ -1,0 +1,13 @@
+# Laufzeitumgebung und Reste
+venv/
+venv.neu/
+venv.alt/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.superpowers/
+*.bak-*
+
+# Ausgaben des Export-Knopfs
+fox-ai-launcher-*.zip

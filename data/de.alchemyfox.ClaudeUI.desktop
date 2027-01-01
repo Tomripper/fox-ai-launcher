@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Fox AI Launcher
+Comment=Claude Code und Pi Agent ohne Terminal
+Exec=/home/bazzite/ClaudeUI/claude-ui
+Icon=fox-ai-launcher
+Categories=Development;Utility;
+Terminal=false
+StartupWMClass=de.alchemyfox.ClaudeUI
+StartupNotify=true

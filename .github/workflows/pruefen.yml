@@ -1,0 +1,24 @@
+name: prüfen
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Syntax der Oberfläche
+        run: for f in claude_ui/web/*.js; do node --check "$f"; done
+      - name: Python-Umgebung
+        run: |
+          python -m venv venv
+          venv/bin/pip install -q -r requirements-dev.txt
+      - name: Ungenutzte Importe
+        run: venv/bin/python -m pyflakes claude_ui/*.py tests/*.py
+      - name: Tests
+        run: venv/bin/python -m pytest -q

@@ -1,0 +1,17 @@
+#!/bin/bash
+# Startet die App aus dem Ordner, in dem dieses Skript liegt. Fehler landen in ~/.cache/claude-ui/start.log
+DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+LOG="$HOME/.cache/claude-ui/start.log"
+mkdir -p "$(dirname "$LOG")"
+melden() {
+  echo "$1" | tee -a "$LOG" >&2
+  if command -v kdialog >/dev/null; then kdialog --title "Fox AI Launcher" --error "$1"
+  elif command -v zenity >/dev/null; then zenity --error --title "Fox AI Launcher" --text "$1"; fi
+  exit 1
+}
+cd "$DIR" || exit 1
+[ -x venv/bin/python ] || melden "Noch nicht eingerichtet. Bitte im Ordner $DIR einmal ausführen: bash install.sh"
+venv/bin/python -m claude_ui.app "$@" 2>"$LOG"
+rc=$?
+[ $rc -eq 0 ] || [ $rc -gt 128 ] || melden "Start fehlgeschlagen: $(tail -n 3 "$LOG")"
+exit $rc

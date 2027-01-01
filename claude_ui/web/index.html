@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- vendor: marked 18.4.1 (UMD), highlight.js 11.12.0 (cdn-assets, common build), theme github-dark -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<title>Fox AI Launcher</title>
+<link rel="stylesheet" href="vendor/hl-dark.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="side-top">
+    <span class="brand"><img src="logo.svg" alt="">Fox AI Launcher</span>
+    <button id="side-toggle" class="icon-btn" title="Seitenleiste ein-/ausblenden"></button>
+  </div>
+  <button id="new-btn" class="new-row"><span class="plus"></span>Neue Sitzung</button>
+  <div id="session-list"></div>
+  <div class="side-bottom">
+    <div class="usage" id="lim5" hidden><div class="u-h"><span>5-Stunden-Limit</span><span class="u-v">–</span></div><div class="u-bar"><div class="u-fill"></div></div></div>
+    <div class="usage" id="lim7" hidden><div class="u-h"><span>Wochenlimit</span><span class="u-v">–</span></div><div class="u-bar"><div class="u-fill"></div></div></div>
+    <button id="account" class="account"><span class="avatar"></span><span class="acc-text"><span class="acc-name">Konto</span><span id="acc-plan" class="acc-plan"></span></span></button>
+  </div>
+</aside>
+<main id="main">
+  <header id="topbar">
+    <button id="side-open" class="icon-btn" title="Seitenleiste einblenden"></button>
+    <div id="title-wrap"><div id="title"></div><div id="subtitle"></div></div>
+    <div class="top-links">
+      <button id="export-btn" class="icon-btn top-link export" title="Für einen anderen Rechner exportieren (ohne Schlüssel)" aria-label="Export für anderen Rechner"></button>
+      <a id="link-deepseek" class="icon-btn top-link ds" href="https://platform.deepseek.com/api_keys" title="DeepSeek API-Schlüssel verwalten (platform.deepseek.com)" aria-label="DeepSeek API-Schlüssel verwalten"></a>
+      <a id="link-venice" class="icon-btn top-link venice" href="https://venice.ai/settings/api" title="Venice API-Schlüssel verwalten (venice.ai)" aria-label="Venice API-Schlüssel verwalten"></a>
+    </div>
+  </header>
+  <section id="chat"></section>
+  <div id="home">
+    <div class="greet"><img class="logo" src="logo.svg" alt=""><span id="greet-text">Hallo</span></div>
+  </div>
+  <div id="composer-wrap">
+    <div id="ribbon"></div>
+    <div id="banner" hidden>Diese Sitzung ist gerade im Terminal aktiv – nur lesen, bis sie frei ist.</div>
+    <div id="queue" hidden></div>
+    <div id="composer">
+      <div id="attach" hidden></div>
+      <textarea id="input" rows="1" placeholder="Wie kann ich dir heute helfen?"></textarea>
+      <div class="c-row">
+        <button id="add-btn" class="icon-btn add" title="Dateien, Bilder oder Ordner anhängen"></button>
+        <input id="file-input" type="file" multiple hidden>
+        <button id="cwd-chip" class="chip" title="Arbeitsordner"></button>
+        <button id="harness-chip" class="chip" title="Womit gearbeitet wird"></button>
+        <button id="mode-chip" class="chip" title="Berechtigungen"></button>
+        <span class="grow"></span>
+        <button id="model-chip" class="chip plain" title="Modell und Effort"></button>
+        <span id="ctx" class="ctx-ring" title="Kontext"><svg viewBox="0 0 20 20"><circle class="rbg" cx="10" cy="10" r="8"/><circle class="rfg" cx="10" cy="10" r="8"/></svg></span>
+        <button id="stop-btn" class="send stop" title="Stoppen" hidden></button>
+        <button id="send-btn" class="send" title="Senden"></button>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="menu" class="menu" hidden></div>
+<div id="toast" hidden></div>
+<div id="drop" hidden><div class="drop-box"><div class="drop-t">Dateien oder Ordner hier ablegen</div><div class="drop-d">Bilder, PDFs, Text, Code – alles, was Claude lesen soll</div></div></div>
+<div id="modal" hidden><div class="modal-box"><button class="icon-btn modal-x" title="Schließen">✕</button><div id="modal-body"></div></div></div>
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/highlight.min.js"></script>
+<script src="app.js?v=20270102e"></script>
+</body>
+</html>
