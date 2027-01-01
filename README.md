@@ -29,6 +29,14 @@ venv/bin/python -m claude_ui.app --demo   # Oberfläche mit Beispieldaten, ohne 
 Module: `app.py` (Fenster), `bridge.py` (Befehle der Oberfläche), `runner.py` (Sitzungen und Rückfragen),
 `guard.py` (was ohne Nachfrage laufen darf), `provider.py` (Anbieter und Schlüssel), `export.py` (Paket für andere Rechner).
 
+## Unterstützen
+
+Freiwillig und ohne Gegenleistung. Wenn dir die App hilft, freue ich mich über 1 € – oder mehr, wenn es dir
+mehr wert ist. Wohin, steht hier:
+
+<!-- Spendenweg einsetzen: Stripe-Zahlungslink (Karte, Apple/Google Pay) oder IBAN -->
+*Wird gerade eingerichtet.*
+
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE).
