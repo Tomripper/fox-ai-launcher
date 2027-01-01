@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Stand sichern, bevor ein Modell etwas ändern darf.
+#
+#   ./sichern                 sichert den aktuellen Stand
+#   ./sichern "vor Test X"    sichert mit eigener Beschreibung
+#
+# Zurückholen, falls ein Modell Schaden angerichtet hat:
+#   ./zurueck                 letzte Sicherung wiederherstellen (alles Ungesicherte geht verloren)
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+
+msg="${1:-Zwischenstand $(date '+%d.%m.%Y %H:%M')}"
+git add -A
+if git diff --cached --quiet; then
+  echo "Nichts zu sichern – Stand ist schon festgeschrieben."
+  exit 0
+fi
+git commit -q -m "$msg"
+echo "Gesichert: $(git log --oneline -1)"
+echo "Zurückholen mit: ./zurueck"

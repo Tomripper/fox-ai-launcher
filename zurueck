@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Auf die letzte Sicherung zurückgehen (Gegenstück zu ./sichern).
+#
+#   ./zurueck        letzte Sicherung wiederherstellen
+#
+# Alles, was seit der letzten Sicherung geändert wurde, geht dabei verloren.
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")"
+
+ziel="$(git log --oneline -1)"
+echo "Stelle wieder her: $ziel"
+git reset --hard -q HEAD
+git clean -fdq -e '*.log'
+echo "Fertig. Stand: $(git log --oneline -1)"
