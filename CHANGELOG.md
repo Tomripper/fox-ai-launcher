@@ -3,6 +3,8 @@
 ## 2027-01-01
 
 ### Neu
+* `sichern` und `zurueck` im Programmordner: Stand vor einem Versuch mit einem unbekannten Modell festschreiben bzw. auf
+  die letzte Sicherung zurückgehen. Das Projekt liegt dafür unter Git, mit privater Kopie bei GitHub.
 * Papierkorb-Knopf an jedem Eintrag der Seitenleiste: löscht die Sitzung sofort, ohne Rückfrage. Geht es nicht
   (Sitzung arbeitet oder ist im Terminal offen), kommt der Eintrag zurück und eine kurze Meldung erscheint.
 * Export-Knopf oben rechts: packt den Programmordner als ZIP für einen anderen Rechner – ohne Schlüssel, Anmeldung,

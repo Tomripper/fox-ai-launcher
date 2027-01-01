@@ -32,6 +32,12 @@ Aufruf eines Skripts (z. B. `python3 - <<EOF`) samt Aufrufform, nicht den Inhalt
 Neue Sitzungen beginnen im Ordner, in dem die App gestartet wurde. Über „Projektordner“ unten rechts (oder „Ordner als Projektordner“ im Plus-Menü) gewählte Ordner werden der Projektordner und bleiben es – auch über Neustarts –, bis ein anderer Ordner gewählt wird.
 Alte Fassungen geänderter Dateien: `~/.cache/claude-ui/backups/` (Sicherungen und hochgeladene Dateien werden nach 14 Tagen gelöscht).
 
+## Stand sichern und zurückholen
+Der Programmordner ist unter Git gestellt. Vor einem Versuch mit einem unbekannten Modell im Ordner `./sichern` (optional mit Beschreibung: `./sichern "vor Test Modell X"`)
+und danach `./zurueck`, falls etwas zerlegt wurde. Alles seit der letzten Sicherung geht dabei verloren – gewollt.
+Nützlich sonst: `git checkout .` (nur Änderungen an Dateien verwerfen, nichts löschen), `git stash` (Änderungen beiseitelegen statt verwerfen),
+`git log --oneline` (Sicherungen ansehen). Entfernte Kopie: privates Repository bei GitHub (`origin`).
+
 ## Weitergeben an einen anderen Rechner
 Oben rechts auf den Export-Knopf (Pfeil in einen Kasten). Er packt den Programmordner als ZIP und meldet Pfad,
 Größe und Prüfsumme. Schlüssel, Anmeldung, Verläufe, Profil und Einstellungen liegen außerhalb des Ordners und sind
