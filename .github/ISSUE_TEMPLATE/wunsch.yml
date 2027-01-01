@@ -1,0 +1,32 @@
+name: Wunsch
+description: Etwas fehlt oder könnte besser sein
+title: "[Wunsch] "
+labels: ["Wunsch"]
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was wünschst du dir?
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Wofür brauchst du es?
+      description: Der Anlass hilft mehr als eine Lösungsskizze.
+    validations:
+      required: true
+  - type: dropdown
+    id: bereich
+    attributes:
+      label: Bereich
+      options: [Sitzungen und Verlauf, Berechtigungen, Modelle und Anbieter, Oberfläche und Aussehen, Export und Einrichtung, Sonstiges]
+    validations:
+      required: true
+  - type: textarea
+    id: weiteres
+    attributes:
+      label: Sonst noch etwas?
+      render: text
+    validations:
+      required: false

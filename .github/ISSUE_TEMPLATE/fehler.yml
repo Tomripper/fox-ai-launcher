@@ -1,0 +1,66 @@
+name: Fehler
+description: Etwas geht nicht oder verhält sich falsch
+title: "[Fehler] "
+labels: ["Fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke fürs Melden. Bitte keine Schlüssel hineinkopieren – sie fangen mit `sk-` bzw. `sk_` an.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was passiert?
+      description: Was hast du gemacht, was ist dann passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was hättest du erwartet?
+    validations:
+      required: true
+  - type: dropdown
+    id: unterbau
+    attributes:
+      label: Womit läuft die Sitzung?
+      options: [Claude Code, Pi Agent, OpenCode, "weiß nicht"]
+    validations:
+      required: true
+  - type: input
+    id: modell
+    attributes:
+      label: Modell
+      placeholder: z. B. deepseek-v4-1-flash-uncensored (auch „unbekannt“ ist eine Antwort)
+    validations:
+      required: true
+  - type: input
+    id: stand
+    attributes:
+      label: Stand des Programms
+      description: Ausgabe von `git -C <Programmordner> log --oneline -1`
+      placeholder: z. B. 77f0321 Screenshot im README …
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: z. B. Bazzite 42, KDE 6.3, Python 3.12
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Auszug aus dem Startprotokoll
+      description: "`~/.cache/claude-ui/start.log`, nur die Zeilen mit Fehler. Zeilen mit Schlüsseln schwärzen."
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: geprueft
+    attributes:
+      label: Vorher geprüft
+      options:
+        - label: In der Anleitung nachgesehen und den Stand neu gestartet
+          required: true

@@ -1,0 +1,24 @@
+name: Tipp
+description: Verbesserung an Abläufen, Texten, Einrichtung oder Aufbau
+title: "[Tipp] "
+labels: ["Tipp"]
+body:
+  - type: textarea
+    id: wo
+    attributes:
+      label: Wo?
+      description: Datei, Menü oder Abschnitt in der Anleitung
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Was schlägst du vor?
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Warum ist das besser?
+    validations:
+      required: false

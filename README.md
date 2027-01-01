@@ -38,6 +38,17 @@ mehr wert ist (Menge erhöhen = Betrag erhöhen): **[Spende über Stripe](https:
 
 In der App steht der Weg unter dem Zahnrad-Menü → „Unterstützen“.
 
+## Mitmachen
+
+Wünsche, Fehler und Tipps sind willkommen:
+
+* [Fehler melden](https://github.com/Tomripper/fox-ai-launcher/issues/new?template=fehler.yml) – mit Stand, System und Modell, damit es nachvollziehbar bleibt
+* [Wunsch äußern](https://github.com/Tomripper/fox-ai-launcher/issues/new?template=wunsch.yml) – was fehlt, und wofür du es brauchst
+* [Tipp geben](https://github.com/Tomripper/fox-ai-launcher/issues/new?template=tipp.yml) – Abläufe, Texte, Einrichtung
+* [Diskussion](https://github.com/Tomripper/fox-ai-launcher/discussions) – für alles, was kein Formular braucht
+
+Gern vorher in die [Anleitung](ANLEITUNG.md) sehen: die meisten Startprobleme stehen dort.
+
 ## Lizenz
 
 MIT, siehe [LICENSE](LICENSE).

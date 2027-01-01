@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Einrichtung, Berechtigungen, Kosten
+    url: https://github.com/Tomripper/fox-ai-launcher/blob/main/ANLEITUNG.md
+    about: Erst hier nachsehen – die meisten Startprobleme stehen dort.
+  - name: Frage oder Idee ohne Formular
+    url: https://github.com/Tomripper/fox-ai-launcher/discussions
+    about: Zwanglos reden, statt ein Issue zu eröffnen.
