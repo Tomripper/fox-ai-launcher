@@ -3,6 +3,7 @@
 ## 2027-01-01
 
 ### Neu
+* „Unterstützen“ im Zahnrad-Menü: freiwillige Spende ab 1 € über einen Stripe-Zahlungslink.
 * `sichern` und `zurueck` im Programmordner: Stand vor einem Versuch mit einem unbekannten Modell festschreiben bzw. auf
   die letzte Sicherung zurückgehen. Das Projekt liegt dafür unter Git, mit privater Kopie bei GitHub.
 * Papierkorb-Knopf an jedem Eintrag der Seitenleiste: löscht die Sitzung sofort, ohne Rückfrage. Geht es nicht

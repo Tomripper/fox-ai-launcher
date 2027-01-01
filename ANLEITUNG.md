@@ -67,5 +67,8 @@ nicht dabei – auf dem anderen Rechner also `bash install.sh` und danach die Sc
 ## Kosten
 Bei DeepSeek und Venice aus Tokens und Modellpreis geschätzt. Verbindlich ist die Abrechnung beim Anbieter.
 
+Die App selbst ist frei. Wer mag, unterstützt die Weiterentwicklung freiwillig mit 1 € oder mehr:
+Zahnrad-Menü oben rechts → „Unterstützen“ (Stripe, Karte/Apple Pay/Google Pay). Ohne Gegenleistung, ohne Abo.
+
 ## Läuft nur mit Zusatz
 Die Qwen-Modelle brauchen den lokalen Strata-Server (`127.0.0.1:8080`).

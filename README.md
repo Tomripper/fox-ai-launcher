@@ -32,10 +32,9 @@ Module: `app.py` (Fenster), `bridge.py` (Befehle der Oberfläche), `runner.py` (
 ## Unterstützen
 
 Freiwillig und ohne Gegenleistung. Wenn dir die App hilft, freue ich mich über 1 € – oder mehr, wenn es dir
-mehr wert ist. Wohin, steht hier:
+mehr wert ist: **[Spende über Stripe](https://buy.stripe.com/3cI14p0lUfvDf6OgYygw000)** (Karte, Apple Pay, Google Pay).
 
-<!-- Spendenweg einsetzen: Stripe-Zahlungslink (Karte, Apple/Google Pay) oder IBAN -->
-*Wird gerade eingerichtet.*
+In der App steht der Weg unter dem Zahnrad-Menü → „Unterstützen“.
 
 ## Lizenz
 

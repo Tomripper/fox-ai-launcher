@@ -1,6 +1,9 @@
 "use strict";
 // Oberfläche: empfängt Ereignisse über ui.receive(ev), sendet Befehle über send(obj).
 
+// Freiwillige Spenden (Stripe-Zahlungslink, 1 € aufwärts)
+const DONATE = "https://buy.stripe.com/3cI14p0lUfvDf6OgYygw000";
+
 function send(obj) {
   if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.backend) {
     window.webkit.messageHandlers.backend.postMessage(JSON.stringify(obj));
@@ -104,6 +107,7 @@ const SVG = {
   deepseek: '<rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="#000" stroke-width="1.6"/><path d="M7.5 6.5h2.8a3.5 3.5 0 0 1 0 7H7.5z" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>',
   venice: '<rect x="3" y="3" width="14" height="14" rx="4" fill="none" stroke="#000" stroke-width="1.6"/><path d="M7 6.5l3 7 3-7" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
   export: '<path d="M10 3v8M6.8 8.2L10 11.4l3.2-3.2M4 13v2.5A1.5 1.5 0 0 0 5.5 17h9a1.5 1.5 0 0 0 1.5-1.5V13" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
+  heart: '<path d="M10 16.5s-6-3.7-6-8a3.2 3.2 0 0 1 6-1.4A3.2 3.2 0 0 1 16 8.5c0 4.3-6 8-6 8z" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>',
 };
 function icon(name, size) {
   const s = el("span", "ico");
@@ -1434,6 +1438,7 @@ function accountMenu(m) {
   m.append(head, el("div", "m-sep"));
   menu.item(m, { t: "Einstellungen", i: "gear", click: () => modal.open("settings") });
   menu.item(m, { t: "Nutzung", i: "chart", click: () => modal.open("usage") });
+  menu.item(m, { t: "Unterstützen", d: "Freiwillig, ab 1 €", i: "heart", click: () => send({ cmd: "link", url: DONATE }) });
   m.append(el("div", "m-sep"));
   menu.item(m, { t: a && !a.logged_in ? "Anmelden" : "Anmeldung und Abmelden", i: "user", click: () => { send({ cmd: "account" }); modal.open("login"); } });
 }
