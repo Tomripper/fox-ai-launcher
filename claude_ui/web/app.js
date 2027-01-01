@@ -1,7 +1,7 @@
 "use strict";
 // Oberfläche: empfängt Ereignisse über ui.receive(ev), sendet Befehle über send(obj).
 
-// Freiwillige Spenden (Stripe-Zahlungslink, 1 € aufwärts)
+// Freiwillige Spenden (Stripe-Zahlungslink, 1 CHF aufwärts)
 const DONATE = "https://buy.stripe.com/3cI14p0lUfvDf6OgYygw000";
 
 function send(obj) {
@@ -1438,7 +1438,7 @@ function accountMenu(m) {
   m.append(head, el("div", "m-sep"));
   menu.item(m, { t: "Einstellungen", i: "gear", click: () => modal.open("settings") });
   menu.item(m, { t: "Nutzung", i: "chart", click: () => modal.open("usage") });
-  menu.item(m, { t: "Unterstützen", d: "Freiwillig, ab 1 €", i: "heart", click: () => send({ cmd: "link", url: DONATE }) });
+  menu.item(m, { t: "Unterstützen", d: "Freiwillig, ab 1 CHF", i: "heart", click: () => send({ cmd: "link", url: DONATE }) });
   m.append(el("div", "m-sep"));
   menu.item(m, { t: a && !a.logged_in ? "Anmelden" : "Anmeldung und Abmelden", i: "user", click: () => { send({ cmd: "account" }); modal.open("login"); } });
 }

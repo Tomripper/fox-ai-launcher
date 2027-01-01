@@ -3,6 +3,8 @@
 Oberfläche für Claude Code, Pi Agent und OpenCode auf Linux (GTK4 + libadwaita + WebKit, Python).
 Gedacht für Bazzite/Fedora Atomic: alles im Benutzerordner, kein `sudo`.
 
+![Fox AI Launcher: Sitzungen links, Verlauf mit Werkzeugen in der Mitte, Rückfrage vor einem Befehl](docs/bild.png)
+
 Einrichtung: `bash install.sh`, danach die App im Startmenü öffnen.
 Ausführliche Schritte, Modellauswahl, Berechtigungen und Kosten stehen in [ANLEITUNG.md](ANLEITUNG.md).
 
@@ -31,8 +33,8 @@ Module: `app.py` (Fenster), `bridge.py` (Befehle der Oberfläche), `runner.py` (
 
 ## Unterstützen
 
-Freiwillig und ohne Gegenleistung. Wenn dir die App hilft, freue ich mich über 1 € – oder mehr, wenn es dir
-mehr wert ist: **[Spende über Stripe](https://buy.stripe.com/3cI14p0lUfvDf6OgYygw000)** (Karte, Apple Pay, Google Pay).
+Freiwillig und ohne Gegenleistung. Wenn dir die App hilft, freue ich mich über 1 CHF – oder mehr, wenn es dir
+mehr wert ist (Menge erhöhen = Betrag erhöhen): **[Spende über Stripe](https://buy.stripe.com/3cI14p0lUfvDf6OgYygw000)** (Karte, Apple Pay, Google Pay).
 
 In der App steht der Weg unter dem Zahnrad-Menü → „Unterstützen“.
 
